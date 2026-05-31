@@ -1,12 +1,9 @@
 # Visitor Advanced Plugin untuk SLiMS
 
-![SLiMS Version](https://img.shields.io/badge/SLiMS-%3E%3D%209.3.0-blue)
-![PHP Version](https://img.shields.io/badge/PHP-%3E%3D%207.4-777BB4)
-![License](https://img.shields.io/badge/License-GPLv3-green)
-
 **Visitor Advanced** adalah plugin untuk [SLiMS (Senayan Library Management System)](https://slims.web.id) yang menyediakan sistem pencatatan kunjungan perpustakaan yang modern dan komprehensif. Plugin ini mendukung pencatatan untuk **anggota**, **non-anggota**, dan **rombongan** dalam satu antarmuka yang ramah pengguna.
 
-![Visitor Advanced Screenshot](https://via.placeholder.com/800x400?text=Visitor+Advanced+Screenshot)
+<img width="1907" height="985" alt="image" src="https://github.com/user-attachments/assets/0f029a72-3bf1-4d66-888d-fbf63b9b655d" />
+
 
 ## Fitur Utama
 
