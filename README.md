@@ -177,7 +177,7 @@ Melalui menu **Reporting**, tersedia tiga jenis laporan:
 - **Visitor Statistics**: Statistik kunjungan (berdasarkan jenis, tujuan, dll.)
 - **Visitor Details**: Riwayat detail setiap kunjungan
 
-## 🛠️ Konfigurasi
+## Konfigurasi
 
 ### Pengaturan Suara (Text-to-Speech)
 
